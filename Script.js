@@ -42,7 +42,7 @@ let div = document.querySelector(".image");
     window.scrollY > 100 ? Efect.classList.add("active") : Efect.classList.remove("active"); 
  }
 
- //==============================================================//
+ //========================== Show Navbar ==================================//
  let Bars = document.querySelector(".fa-bars");
  let Xmark = document.querySelector(".fa-xmark");
  let Navbar = document.querySelector(".nav");
@@ -57,10 +57,10 @@ let div = document.querySelector(".image");
 
  Bars.addEventListener("click",() => {
    ShowNavbar(Navbar);
-   Bars.style.display = "none";
+   ShowNavbar(Bars);
 });
 
 Xmark.addEventListener("click",() => {
-    ClearActiveForNavbar(Navbar);
-    Bars.style.display = "block";
+   ClearActiveForNavbar(Navbar);
+   ClearActiveForNavbar(Bars);
  });

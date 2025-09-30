@@ -47,7 +47,7 @@ body{
 
 .header nav ul a{
    margin: 0 4rem;
-   font-size: 1.6rem;
+   font-size: 1.5rem;
    font-weight: 600;
    color: var(--color-black);
 }
@@ -656,6 +656,10 @@ body{
   z-index: 1;
   margin: .5rem;
   font-size: 2rem;
+}
+
+.header .fa-bars.active{
+  display: none;
 }
 
 .header .fa-bars:hover{
